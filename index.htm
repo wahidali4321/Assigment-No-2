@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Landing Page -->
+  <div id="landing-page" class="page">
+    <h1>Welcome to the Quiz App</h1>
+    <p>Select a subject to start:</p>
+    <button onclick="startQuiz('html')">HTML</button>
+    <button onclick="startQuiz('css')">CSS</button>
+    <button onclick="startQuiz('javascript')">JavaScript</button>
+  </div>
+
+  <!-- Quiz Page -->
+  <div id="quiz-page" class="page hidden">
+    <div id="timer">15</div>
+    <div id="question-container"></div>
+    <div id="options-container"></div>
+    <button onclick="prevQuestion()">Previous</button>
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+
+  <!-- Result Page -->
+  <div id="result-page" class="page hidden">
+    <h2>Quiz Results</h2>
+    <p id="score"></p>
+    <p id="percentage"></p>
+    <div id="answer-summary"></div>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="saveScore()">Save Score</button>
+    <button onclick="showLeaderboard()">View Leaderboard</button>
+    <button onclick="restartQuiz()">Retake Quiz</button>
+  </div>
+
+  <!-- Leaderboard Page -->
+  <div id="leaderboard-page" class="page hidden">
+    <h2>Leaderboard</h2>
+    <ul id="leaderboard"></ul>
+    <button onclick="goHome()">Back to Home</button>
+  </div>
+
+  <script src="question.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
